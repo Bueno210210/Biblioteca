@@ -1,0 +1,14 @@
+DAO\LivroDAO.class
+biblioteca\Biblioteca.class
+models\Livro.class
+views\CadastroLivrosForm$1.class
+views\ConsultaLivroForm$2.class
+controllers\LivroController.class
+views\CadastroLivrosForm.class
+views\GerenciarLivrosForm$1.class
+views\GerenciarLivrosForm.class
+views\ConsultaLivroForm$1.class
+views\ConsultaLivroForm.class
+views\ConsultaLivroForm$3.class
+views\HomeForm.class
+DAO\DbConnection.class
